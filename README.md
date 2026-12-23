@@ -10,6 +10,34 @@
 
 ---
 
+## Screenshots
+
+### Main Dashboard
+
+<p align="center">
+  <img src="screenshots/nexus (5).png" alt="NEXUS Dashboard" width="100%">
+</p>
+
+### AI Chat Interface
+
+<p align="center">
+  <img src="screenshots/nexus (1).png" alt="NEXUS AI Chat" width="90%">
+</p>
+
+### Voice Assistant
+
+<p align="center">
+  <img src="screenshots/nexus (2).png" alt="NEXUS Voice Assistant" width="90%">
+</p>
+
+### Settings
+
+<p align="center">
+  <img src="screenshots/nexus (4).png" alt="NEXUS Memory System" width="90%">
+</p>
+
+
+
 ## Overview
 
 **NEXUS** is an AI-powered personal assistant built with a modern web interface and a Python-based backend. It is designed to provide an interactive AI experience with text conversations, voice input, voice responses, and intelligent assistance.
