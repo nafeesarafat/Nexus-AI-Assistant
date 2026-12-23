@@ -1,0 +1,22 @@
+.workspace-menu {
+  display: none; flex: 0 0 40px; width: 40px; height: 40px; align-items: center; justify-content: center;
+  border: 1px solid #39394c; border-radius: 10px; color: #d7cafa; background: #242239;
+}
+.workspace-drawer {
+  position: fixed; inset: 0 auto 0 0; margin: 0; padding: 0; width: min(320px, calc(100vw - 30px));
+  max-width: none; height: 100dvh; max-height: none; border: 0; border-right: 1px solid #38384b;
+  background: #151620; color: #eeedf7; box-shadow: 12px 0 35px #0006;
+}
+.workspace-drawer::backdrop { background: #060711a6; }
+.workspace-drawer-inner { min-height: 100%; padding: max(18px, env(safe-area-inset-top)) 15px max(18px, env(safe-area-inset-bottom)); }
+.workspace-drawer-head { display: flex; align-items: center; gap: 10px; padding: 0 4px 20px; margin-bottom: 14px; border-bottom: 1px solid #303243; }
+.workspace-drawer-head strong { flex: 1; font-size: 15px; }
+.workspace-drawer-head button { display: grid; place-items: center; width: 38px; height: 38px; color: #bbb4d1; border: 1px solid #38384b; border-radius: 9px; background: #212131; }
+.workspace-drawer nav { display: flex; flex-direction: column; gap: 4px; }
+.workspace-drawer nav a { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 0 12px; border-radius: 9px; color: #b0afc3; text-decoration: none; font-size: 14px; }
+.workspace-drawer nav a[aria-current="page"] { background: #2b2442; color: #c6b4ff; }
+.workspace-drawer nav a:hover { background: #26263a; }
+.workspace-menu:focus-visible, .workspace-drawer a:focus-visible, .workspace-drawer button:focus-visible { outline: 2px solid #b39bff; outline-offset: 2px; }
+@media (max-width: 767px) { .workspace-menu { display: inline-flex; } }
+
+html:has(.workspace-drawer[open]) { overflow: hidden; }

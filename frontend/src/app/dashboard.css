@@ -1,0 +1,73 @@
+.dashboard { max-width: 1500px; margin: 0 auto; padding: 26px clamp(18px, 3.2vw, 54px) 38px; color: #f4f8ff; }
+.dash-hero { min-height: 270px; position: relative; display: flex; align-items: center; justify-content: space-between; overflow: hidden; border: 1px solid #22384d; border-radius: 14px; padding: 24px clamp(22px, 3.4vw, 54px); background: radial-gradient(ellipse at 78% 45%, #10364b 0%, #0b1a2b 37%, #0b1424 74%); }
+.dash-hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .25; background-image: linear-gradient(#4e8db329 1px, transparent 1px), linear-gradient(90deg, #4e8db329 1px, transparent 1px); background-size: 32px 32px; mask-image: linear-gradient(90deg, transparent 15%, #000 85%); }
+.dash-hero-copy, .dash-core-wrap { position: relative; }
+.dash-eyebrow, .dash-kicker, .dash-core-wrap > span { font-size: 10px; font-weight: 700; letter-spacing: .15em; color: #70cfe3; }
+.dash-eyebrow { display: flex; align-items: center; gap: 9px; }
+.dash-eyebrow span { width: 20px; height: 2px; background: #00d9ff; }
+.dash-hero h1 { font-size: clamp(32px, 3.4vw, 52px); line-height: 1.08; letter-spacing: -.055em; font-weight: 650; margin: 14px 0 8px; }
+.dash-period { color: #00d9ff; }
+.dash-hero p { color: #b0c0d2; font-size: 16px; margin: 0; }
+.dash-meta { display: flex; align-items: center; gap: 10px; margin-top: 20px; color: #8998ae; font-size: 12px; }
+.dash-meta b { width: 3px; height: 3px; border-radius: 50%; background: #67849b; }
+.dash-availability { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid #284459; border-radius: 6px; background: #0b1b2b; color: #b1c8dc; font-size: 12px; margin-top: 13px; }
+.dash-core-wrap { width: clamp(160px, 21vw, 260px); flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.dash-core-wrap > span { color: #72a9c1; font-size: 9px; }
+.dash-core { position: relative; width: 100%; aspect-ratio: 1; }
+.core-halo { position: absolute; inset: 8%; border-radius: 50%; background: radial-gradient(circle, #00d9ff18, #176bff12 45%, transparent 70%); }
+.core-svg { width: 100%; height: 100%; position: relative; opacity: .65; }
+.core-online .core-svg { opacity: 1; }
+.core-orbit { transform-origin: 130px 130px; animation: core-spin 32s linear infinite; }
+@keyframes core-spin { to { transform: rotate(360deg); } }
+.dash-section { margin-top: 25px; }
+.dash-section-head { display: flex; align-items: end; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.dash-kicker { color: #6e8ba5; font-size: 9px; }
+.dash-section h2 { font-size: 20px; font-weight: 620; letter-spacing: -.025em; margin: 2px 0 0; line-height: 1.25; }
+.dash-actions, .dash-services { display: grid; gap: 10px; }
+.dash-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dash-action, .dash-service, .dash-history, .dash-capabilities a { background: #0b1424; border: 1px solid rgba(120,160,210,.16); border-radius: 10px; }
+.dash-action { position: relative; padding: 15px; display: flex; flex-direction: column; align-items: flex-start; transition: border-color .18s, background .18s, transform .18s; }
+.dash-action:hover { background: #101d30; border-color: #27687d; transform: translateY(-2px); }
+.dash-action-icon { width: 36px; height: 36px; display: grid; place-items: center; background: #103044; color: #51dcf4; border: 1px solid #214759; border-radius: 8px; margin-bottom: 10px; }
+.dash-arrow { position: absolute; top: 17px; right: 15px; color: #66839c; }
+.dash-action strong { font-size: 14px; font-weight: 620; }
+.dash-action small, .dash-history small { color: #8998ae; font-size: 12px; margin-top: 3px; }
+.dash-services { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.dash-service { padding: 13px; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }
+.dash-service > svg { color: #6faac4; margin-bottom: 3px; }
+.dash-service > span { font-size: 12px; color: #aab9cb; }
+.dash-service strong { display: flex; align-items: center; gap: 6px; color: #d6e5f4; font-weight: 550; font-size: 12px; overflow-wrap: anywhere; }
+.dash-refresh { display: inline-flex; align-items: center; gap: 6px; color: #a5bdd0 !important; background: #0b1424; border: 1px solid #24374b; border-radius: 7px; padding: 7px 10px; font-size: 12px !important; }
+.dash-refresh:hover { color: #00d9ff !important; }
+.dash-history { padding: 3px 12px; }
+.dash-history > p { font-size: 13px; color: #8998ae; padding: 13px 3px; margin: 0; }
+.dash-history-row { display: flex; align-items: center; border-bottom: 1px solid #1c2b3e; }
+.dash-history-row:last-child { border-bottom: 0; }
+.dash-history-row a { flex: 1; display: flex; align-items: center; gap: 11px; padding: 10px 3px; min-width: 0; }
+.dash-history-row a > svg { color: #78aac4; flex-shrink: 0; }
+.dash-history-row a > span { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.dash-history-row strong, .dash-history-row small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dash-history-row strong { font-weight: 580; font-size: 13px; }
+.dash-history-row time { color: #8998ae; font-size: 11px; white-space: nowrap; }
+.dash-history-row button { border: 0; background: transparent; color: #8998ae; padding: 8px; }
+.dash-history-row button:hover { color: #ff9696; }
+.dash-capabilities { display: flex; gap: 8px; flex-wrap: wrap; }
+.dash-capabilities a { display: flex; align-items: center; gap: 7px; font-size: 12px; color: #b6c8db; padding: 8px 11px; border-radius: 7px; }
+.dash-capabilities svg { color: #65cce4; }
+@media (max-width: 1100px) {
+  .dash-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dash-services { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 500px) {
+  .dashboard { padding: 14px 12px 24px; }
+  .dash-hero { padding: 18px 15px; min-height: 200px; }
+  .dash-core-wrap { width: 105px; }
+  .dash-core-wrap > span { font-size: 7px; letter-spacing: .04em; }
+  .dash-hero h1 { font-size: 28px; }
+  .dash-hero p { font-size: 13px; }
+  .dash-eyebrow { font-size: 8px; letter-spacing: .08em; }
+  .dash-meta { flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+  .dash-services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dash-action { padding: 11px; }
+  .dash-history-row time { display: none; }
+}

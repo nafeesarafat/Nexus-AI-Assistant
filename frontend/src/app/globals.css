@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: #050914;
+  color: #F4F8FF;
+  font-family: Inter, Geist, ui-sans-serif, system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(120,160,210,0.2); border-radius: 3px; }
+
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+html[data-nexus-theme="graphite"] .nx-workspace {
+  --nx-bg: #191b1e;
+  --nx-side: #22252a;
+  --nx-line: #363b42;
+  --nx-text: #f0f2f4;
+  --nx-muted: #a3a9b0;
+  --nx-accent: #88c9bf;
+}
+html[data-nexus-theme="graphite"] .nx-header,
+html[data-nexus-theme="graphite"] .nx-sidebar,
+html[data-nexus-theme="graphite"] .nx-main { background: #22252a; }
+html[data-nexus-theme="graphite"] .vs-page {
+  --vs-bg: #171a1d;
+  --vs-card: #23282d;
+  --vs-border: #383f46;
+  background: radial-gradient(ellipse at 15% 0%, #283236, transparent 45%), var(--vs-bg);
+}
+html[data-nexus-theme="graphite"] .bg-bg { background-color: #191b1e; }
+html[data-nexus-theme="graphite"] .bg-sidebar { background-color: #22252a; }
+html[data-nexus-theme="graphite"] .bg-panel,
+html[data-nexus-theme="graphite"] .bg-panel2 { background-color: #292e34; }
+html[data-nexus-motion="reduced"] *,
+html[data-nexus-motion="reduced"] *::before,
+html[data-nexus-motion="reduced"] *::after {
+  animation-duration: .01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .01ms !important;
+  scroll-behavior: auto !important;
+}
